@@ -11,7 +11,9 @@
 -------
 
 
-Watch the demo video [here](https://youtu.be/BFAp0zJtHbo)
+Watch the demo video [here](https://youtu.be/BFAp0zJtHbo),
+
+Try a vibe-coded browser version of Newey [here](https://tcvdijk.github.io/newey-webvibe/). It is provided for easy first impressions only: it is not the "real" Newey – all research was performed using the Python code in this repository.
 
 **Abstract**
 
